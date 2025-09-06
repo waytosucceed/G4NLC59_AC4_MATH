@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which two symmetries do starfish have?",
+    "options": ["Only reflection", "Only rotation", "Reflection + rotation", "None"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "If a square is rotated 180°, it will look:",
+    "options": ["Different", "Same", "Smaller", "Flipped"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Which letter has no line of symmetry?",
+    "options": ["Z", "O", "H", "A"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Why does the sun show rotational symmetry?",
+    "options": ["Because it is round", "Because rays repeat around center", "Because it is bright", "Because it moves in sky"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Which letter has rotational symmetry of order 2?",
+    "options": ["N", "Z", "S", "H"],
+    "correct": 3
+  }
+]
